@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style sheet/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Women's Cricket</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    /* ======= HERO SECTION ======= */
+    .hero {
+      position: relative;
+      background: url('https://upload.wikimedia.org/wikipedia/commons/d/d7/Bangladesh_women%27s_cricket_team_2018.jpg') center/cover no-repeat;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #e0e0e0;
+    }
+
+    .section-title {
+      font-weight: 600;
+      border-left: 5px solid #006a4e;
+      padding-left: 10px;
+      margin-bottom: 1.5rem;
+    }
+
+    iframe {
+      border: none;
+    }
+
+    .photo-gallery img {
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .photo-gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .card-news img {
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .table thead {
+      background-color: #006a4e;
+      color: white;
+    }
+
+    footer {
+      background-color: #212529;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+      <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center" href="../index.html"><img src="../images/logo.svg" alt="BCB logo"><span>Bangladesh Cricket Board</span></a>
+          <button class="navbar-toggler"type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navMain">
+            <ul class="navbar-nav ms-auto mb-2">
+              <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="../pages/news.html">News</a></li>
+              <li class="nav-item"><a class="nav-link" href="../pages/matches.html">Matches</a></li>
+              <li class="nav-item"><a class="nav-link active" href="../pages/womens-cricket.html">Women's Cricket</a></li>
+              <li class="nav-item"><a class="nav-link" href="../pages/players.html">Players</a></li>
+              <li class="nav-item"><a class="nav-link" href="../pages/gallery.html">Gallery</a></li>
+              <li class="nav-item"><a class="nav-link" href="../pages/about.html">About Us</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      </header>
+
+
+
+      <!-- ======= HERO SECTION ======= -->
+        <section class="hero">
+          <div class="hero-content">
+            <h1>Bangladesh Women's Cricket Team</h1>
+            <p>Strength • Determination • Pride</p>
+            <a href="#history" class="btn btn-success btn-lg mt-3">Explore More</a>
+          </div>
+        </section>
+
+        <div class="container mt-5">
+
+          <!-- ======= HISTORY ======= -->
+          <section id="history" class="mb-5">
+            <h2 class="section-title">History</h2>
+            <p>
+              The Bangladesh Women’s National Cricket Team represents the country in international women’s cricket.
+              They gained ODI status in 2011 and achieved global recognition after their stunning victory against India in
+              the 2018 Asia Cup final — a historic moment for the nation.
+            </p>
+            <p>
+              Since then, the team has continued to grow stronger, developing skilled all-rounders, powerful batters, and
+              world-class bowlers who proudly carry the green and red flag across the world.
+            </p>
+          </section>
+
+          <!-- ======= VIDEOS ======= -->
+          <section id="videos" class="mb-5">
+            <h2 class="section-title">Videos</h2>
+            <div class="row justify-content-center mb-4">
+              <div class="col-md-10 col-lg-8">
+                <div class="ratio ratio-16x9 shadow rounded-3 overflow-hidden">
+                  <iframe src="https://www.youtube.com/embed/Bf7uW4yU7gA" 
+                    title="Main Video"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+                </div>
+                <p class="text-center fw-semibold mt-2">Historic Asia Cup 2018 Victory</p>
+              </div>
+            </div>
+
+            <div class="row g-4">
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="ratio ratio-16x9 shadow-sm rounded-3 overflow-hidden">
+                  <iframe src="https://www.youtube.com/embed/YFv_gJ1fTvs" title="Highlight 1" allowfullscreen></iframe>
+                </div>
+                <p class="text-center fw-semibold mt-2">Top Bowling Moments</p>
+              </div>
+
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="ratio ratio-16x9 shadow-sm rounded-3 overflow-hidden">
+                  <iframe src="https://www.youtube.com/embed/xA7zCjjP2g8" title="Highlight 2" allowfullscreen></iframe>
+                </div>
+                <p class="text-center fw-semibold mt-2">Memorable Batting Innings</p>
+              </div>
+
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="ratio ratio-16x9 shadow-sm rounded-3 overflow-hidden">
+                  <iframe src="https://www.youtube.com/embed/_F4JfQUWZfs" title="Highlight 3" allowfullscreen></iframe>
+                </div>
+                <p class="text-center fw-semibold mt-2">Fielding Excellence</p>
+              </div>
+
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="ratio ratio-16x9 shadow-sm rounded-3 overflow-hidden">
+                  <iframe src="https://www.youtube.com/embed/6X0gYpnGj_w" title="Highlight 4" allowfullscreen></iframe>
+                </div>
+                <p class="text-center fw-semibold mt-2">Team Spirit & Celebration</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- ======= PHOTO GALLERY ======= -->
+          <section id="photos" class="mb-5">
+            <h2 class="section-title">Photo Gallery</h2>
+            <div class="row g-3 photo-gallery">
+              <div class="col-6 col-md-4 col-lg-3"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Bangladesh_women%27s_cricket_team_2018.jpg" alt="Team photo"></div>
+              <div class="col-6 col-md-4 col-lg-3"><img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Bangladesh_women_cricket_team_2019.jpg" alt="Match photo"></div>
+              <div class="col-6 col-md-4 col-lg-3"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Bangladesh_women%27s_team_fielding_2020.jpg" alt="Fielding"></div>
+              <div class="col-6 col-md-4 col-lg-3"><img src="https://upload.wikimedia.org/wikipedia/commons/5/58/Bangladesh_women_cricket_celebration.jpg" alt="Celebration"></div>
+            </div>
+          </section>
+
+          <!-- ======= NEWS ======= -->
+          <section id="news" class="mb-5">
+            <h2 class="section-title">Latest News</h2>
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="card card-news shadow-sm border-0">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Bangladesh_women%27s_cricket_team_2018.jpg" class="card-img-top" alt="News 1">
+                  <div class="card-body">
+                    <h5 class="card-title">Bangladesh Beat Pakistan in T20 Series</h5>
+                    <p class="card-text text-muted">Bangladesh sealed the T20 series 2-1 with standout performances by Salma Khatun and Fargana Hoque.</p>
+                    <a href="#" class="btn btn-success btn-sm">Read more</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="card card-news shadow-sm border-0">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Bangladesh_women_cricket_team_2019.jpg" class="card-img-top" alt="News 2">
+                  <div class="card-body">
+                    <h5 class="card-title">Bangladesh Women Qualify for World Cup</h5>
+                    <p class="card-text text-muted">Consistent performances in the qualifiers secured their spot in the upcoming ICC Women’s World Cup.</p>
+                    <a href="#" class="btn btn-success btn-sm">Read more</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="card card-news shadow-sm border-0">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Bangladesh_women%27s_team_fielding_2020.jpg" class="card-img-top" alt="News 3">
+                  <div class="card-body">
+                    <h5 class="card-title">Emerging Stars Shine in Domestic League</h5>
+                    <p class="card-text text-muted">Young players from domestic tournaments continue to impress, highlighting the future of women’s cricket.</p>
+                    <a href="#" class="btn btn-success btn-sm">Read more</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ======= MATCH FIXTURES ======= -->
+          <section id="matches" class="mb-5">
+            <h2 class="section-title">Matches: Fixtures & Results</h2>
+            <div class="table-responsive shadow-sm">
+              <table class="table table-bordered align-middle">
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>Opponent</th>
+                    <th>Venue</th>
+                    <th>Result</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>10 Oct 2025</td>
+                    <td>India Women</td>
+                    <td>Dhaka</td>
+                    <td><span class="text-success fw-bold">Won by 5 wickets</span></td>
+                  </tr>
+                  <tr>
+                    <td>17 Oct 2025</td>
+                    <td>Pakistan Women</td>
+                    <td>Chittagong</td>
+                    <td><span class="text-danger fw-bold">Lost by 12 runs</span></td>
+                  </tr>
+                  <tr>
+                    <td>25 Oct 2025</td>
+                    <td>Sri Lanka Women</td>
+                    <td>Colombo</td>
+                    <td><span class="text-muted fw-bold">Upcoming</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+
+
+
+
+
+        <!--Contact details+Comment section-->
+      <section id="contact" class="py-4">
+        <div class="container">
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <h2>Contact Us</h2>
+            <p class="tex-muted">For media, ticketing and general inquiries use the form or contact details.</p>
+            <ul class="list-unstyled">
+              <li><strong>Adress:</strong> F Block, Banasree, Dhaka, Bangladesh</li>
+              <li><strong>Email:</strong> abdulmannanmahadihasan@gmail.com</li>
+              <li><strong>Phone:</strong> +880-1972526763</li>
+            </ul>
+          </div>
+          <div class="col-md-6 mb-3">
+          <form>
+            <h3>Leave a comment</h3>
+            <div class="mb-3">
+              <label class="form-label">Name</label>
+              <input type="text" class="form-control" placeholder="Your Full Name">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="you@gmail.com">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="4" aria-placeholder="Write your message here..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Comment</button>
+          </form>
+          </div>
+        </div>
+        </div>
+      </section>
+
+
+
+
+
+
+
+
+
+
+
+      <!-- FOOTER -->
+    <footer class="bg-dark text-light py-4">
+      <div class="container d-md-flex justify-content-between align-items-center">
+        <div class="mb-2 mb-md-0">© 2025 Bangladesh Cricket Board
+        <div class="mb-2 mb-md-0 ">
+          <a href="#" class="text-light me-3">Privacy</a>
+          <a href="#" class="text-light">Terms</a>
+        </div>
+        </div>
+        <div>
+          <a href="#top" class="btn btn-primary text-white"> Back to top <i class="bi bi-caret-up-fill"></i></a>
+        </div>
+      </div>
+    </footer>
+</body>
+</html>
